@@ -32,8 +32,7 @@ From shortlisted models, I manually verify new additions to make sure the list r
 - Datasets
 - Libraries -->
 
-## Overview
-2025 snapshot from [_our review paper_](https://www.sciencedirect.com/science/article/pii/S0959440X25000223). 
+2025 snapshot from [our review paper](https://www.sciencedirect.com/science/article/pii/S0959440X25000223). 
 
 ![Overview](overview.jpg)
 
